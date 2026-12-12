@@ -60,7 +60,7 @@ The Power BI dashboard contains four pages:
 ![Host Performance Analysis](https://github.com/Omobolanle-Onayemi/Airbnb_Market_Intelligence/blob/main/screenshot/Host%20Performance%20Analysis%20Dashboard.png)
 
 ### Review Activity & Listing Scores
-![Review Activity & Listing Scores](screenshots/page4_review_activity.png)
+![Review Activity & Listing Scores](https://github.com/Omobolanle-Onayemi/Airbnb_Market_Intelligence/blob/main/screenshot/Review%20Activity%20%26%20Listing%20Score%20Dashboard.png)
 
 ## 6. Key Findings
 
