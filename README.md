@@ -1,4 +1,4 @@
-# Airbnb_Market_Intelligence
+# Airbnb Market Intelligence: Listing Distribution, Pricing and Review Activity Dashboard
 Airbnb listing, pricing, host performance and review analysis using SQL Server and Power BI.
 ## 1. Project Overview
 
@@ -47,7 +47,7 @@ The Power BI dashboard contains four pages:
 3. **Host Performance Analysis:** Shows host counts, listings per host, response and acceptance indicators, and superhost information.
 4. **Review Activity & Listing Scores:** Shows review activity over time, review distribution and available listing ratings.
 
-**Using the Pricing page:** select one city in the City slicer. The room type and accommodates charts then show prices for the selected city only. With no city selected they combine prices from different currencies and are not meaningful.\
+**Using the Pricing page:** select one city in the City slicer. The room type and accommodates charts then show prices for the selected city only. With no city selected they combine prices from different currencies and are not meaningful.
 ## Dashboard Preview
 
 ### Airbnb Market Overview
@@ -75,7 +75,7 @@ The Power BI dashboard contains four pages:
 
 ## 7. Validation
 
-Total listings (279,712), total reviews (5,373,143) and total hosts (182,024) were checked against SQL queries and matched the dashboard. Details are in the validation evidence document.
+Total listings (279,712), total reviews (5,373,143) and total hosts (182,024) were checked against SQL queries and matched the dashboard. Details are in the validation evidence document in the project Google Drive folder.
 
 ## 8. Limitations
 
@@ -88,7 +88,9 @@ Total listings (279,712), total reviews (5,373,143) and total hosts (182,024) we
 
 ## 9. Project Files
 
-The project contains the SQL script, executive summary, data quality assessment, KPI definitions, validation evidence and dashboard screenshots.
+The repository contains the SQL script, KPI definitions and dashboard screenshots.
+
+The executive summary, data quality assessment, validation evidence and Power BI file (Airbnb.pbix) are in the project Google Drive folder: [Google Drive folder](https://drive.google.com/drive/folders/1g81LcuwVQszvjQakzfeKkqrENtd56ZTk?usp=sharing).
 
 The Power BI file (Airbnb.pbix) is too large for GitHub and is available in the project Google Drive folder: [https://drive.google.com/drive/folders/1g81LcuwVQszvjQakzfeKkqrENtd56ZTk?usp=sharing]
 
