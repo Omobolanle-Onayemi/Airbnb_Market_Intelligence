@@ -54,7 +54,7 @@ The Power BI dashboard contains four pages:
 ![Airbnb Market Overview](https://github.com/Omobolanle-Onayemi/Airbnb_Market_Intelligence/blob/main/Dashboard%20Screenshot/Airbnb%20Market%20Overview%20Dashboard.png)
 
 ### Pricing & Property Analysis
-![Pricing & Property Analysis](https://github.com/Omobolanle-Onayemi/Airbnb_Market_Intelligence/blob/main/screenshot/Pricing%20%26%20Property%20Analysis%20Dashboard.png)
+![Pricing & Property Analysis]()
 
 ### Host Performance Analysis
 ![Host Performance Analysis](https://github.com/Omobolanle-Onayemi/Airbnb_Market_Intelligence/blob/main/screenshot/Host%20Performance%20Analysis%20Dashboard.png)
