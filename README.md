@@ -47,7 +47,20 @@ The Power BI dashboard contains four pages:
 3. **Host Performance Analysis:** Shows host counts, listings per host, response and acceptance indicators, and superhost information.
 4. **Review Activity & Listing Scores:** Shows review activity over time, review distribution and available listing ratings.
 
-**Using the Pricing page:** select one city in the City slicer. The room type and accommodates charts then show prices for the selected city only. With no city selected they combine prices from different currencies and are not meaningful.
+**Using the Pricing page:** select one city in the City slicer. The room type and accommodates charts then show prices for the selected city only. With no city selected they combine prices from different currencies and are not meaningful.\
+## Dashboard Preview
+
+### Airbnb Market Overview
+![Airbnb Market Overview](screenshots/page1_market_overview.png)
+
+### Pricing & Property Analysis
+![Pricing & Property Analysis](screenshots/page2_pricing_property.png)
+
+### Host Performance Analysis
+![Host Performance Analysis](screenshots/page3_host_performance.png)
+
+### Review Activity & Listing Scores
+![Review Activity & Listing Scores](screenshots/page4_review_activity.png)
 
 ## 6. Key Findings
 
@@ -79,8 +92,7 @@ The project contains the SQL script, executive summary, data quality assessment,
 
 The Power BI file (Airbnb.pbix) is too large for GitHub and is available in the project Google Drive folder: [Drive link]
 
-## 10. Airbnb Dashboard
 
-## 11. Conclusion
+## 10. Conclusion
 
 This project helped me practise data cleaning, SQL analysis, data modelling and dashboard development. It also provided insights into Airbnb listing distribution, pricing patterns, host indicators and review activity across the ten cities.
