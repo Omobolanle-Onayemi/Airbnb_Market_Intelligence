@@ -90,7 +90,7 @@ Total listings (279,712), total reviews (5,373,143) and total hosts (182,024) we
 
 The project contains the SQL script, executive summary, data quality assessment, KPI definitions, validation evidence and dashboard screenshots.
 
-The Power BI file (Airbnb.pbix) is too large for GitHub and is available in the project Google Drive folder: [Drive link]
+The Power BI file (Airbnb.pbix) is too large for GitHub and is available in the project Google Drive folder: [https://drive.google.com/drive/folders/1g81LcuwVQszvjQakzfeKkqrENtd56ZTk?usp=sharing]
 
 
 ## 10. Conclusion
